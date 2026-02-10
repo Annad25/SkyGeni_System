@@ -22,12 +22,12 @@ The SkyGeni Pipeline Sentinel is a lightweight intelligence layer designed to so
 
 ## The Approach
 
-### 1. Diagnosis (The "Why")
+### 1. Diagnosis (The 'Why')
 Exploratory analysis revealed that a healthy pipeline volume was masking a **2-quarter decline in Win Rate**. The root cause was not a lack of leads, but an accumulation of "bloat":
 * **Cycle Time Inversion:** In Q1 2024, Won deals took *longer* to close than Lost deals for the first time.
 * **Zombie Revenue:** Deals held past their "expiration date" (85th percentile of cycle time) were consuming 30%+ of sales capacity.
 
-### 2. Solution (The "How")
+### 2. Solution 
 We implemented a **Probabilistic Risk Engine** (`SalesRiskEngine`) rather than a black-box ML model. 
 * **Logic:** The engine uses a **Naive Bayes-style "Win Rate Multiplier"**.
 * **Mechanism:** It calculates the historical win rate for every deal attribute (Industry, Region, Lead Source) and multiplies them to generate a composite "Probability Score."
@@ -45,7 +45,7 @@ We implemented a **Probabilistic Risk Engine** (`SalesRiskEngine`) rather than a
 ### Execution Steps
 1.  **Clone the repo:**
     ```bash
-    git clone <>
+    git clone <https://github.com/Annad25/SkyGeni_System>
     ```
 2.  **Launch the Analysis:**
     * Open `skygeni_analysis.ipynb`.
