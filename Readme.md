@@ -9,7 +9,7 @@ The SkyGeni Pipeline Sentinel is a lightweight intelligence layer designed to so
 
 ### 1. Documentation
 * **`Part 1 - Problem Framing.docx`**: Business context, hypothesis, and key diagnostic metrics.
-* **`Part 4 - System Design.docx`**: Architecture for the production system (Docker/Airflow), implementation guide, and self-critique.
+* **`Part 4 - System Design.docx, Reflection`**: Architecture for the production system (Docker/Airflow), implementation guide, and self-critique.
 
 ### 2. Code & Analysis
 * **`skygeni_analysis.ipynb`**: The core data science notebook containing:
